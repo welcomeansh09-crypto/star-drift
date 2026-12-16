@@ -2,7 +2,7 @@
 
 A fast, playable arcade space shooter that runs in any modern browser. Built with HTML5 Canvas and vanilla JavaScript, with no frameworks, no build step and no dependencies.
 
-**Live demo:** https://YOUR-USERNAME.github.io/star-drift/
+**Live demo:** https://welcomeansh09-crypto.github.io/star-drift/
 
 <!-- Add a screenshot or GIF here, for example: ![Gameplay](docs/screenshot.png) -->
 
@@ -33,7 +33,7 @@ Avoid colliding with enemies. Small enemies score 10 points, armored ones score 
 No installation is needed.
 
 ```bash
-git clone https://github.com/YOUR-USERNAME/star-drift.git
+git clone https://github.com/welcomeansh09-crypto/star-drift.git
 cd star-drift
 # Open index.html in your browser, or serve it locally:
 python3 -m http.server 8000
@@ -46,7 +46,7 @@ Then visit http://localhost:8000.
 1. Push the repository to GitHub.
 2. Go to **Settings → Pages**.
 3. Under **Build and deployment**, choose **Deploy from a branch**, select `main` and `/ (root)`, then save.
-4. Your game goes live at `https://YOUR-USERNAME.github.io/star-drift/`.
+4. Your game goes live at `https://welcomeansh09-crypto.github.io/star-drift/`.
 
 ## How it works
 
